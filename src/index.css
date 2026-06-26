@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arctic-powder: #F1F6F4;
+  --color-mystic-mint: #D9E8E2;
+  --color-forsythia: #FFC801;
+  --color-deep-saffron: #FF9932;
+  --color-nocturnal-expedition: #114C5A;
+  --color-oceanic-noir: #172B36;
+  
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-oceanic-noir);
+    color: var(--color-arctic-powder);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom WAAPI / CSS Transitions */
+.bento-transition {
+  transition: all 0.4s ease-in-out;
+}
+
+.hover-micro-transition {
+  transition: all 0.2s ease-out;
+}
